@@ -62,7 +62,7 @@ jobs:
         run: md5sum --tag snapcraft-rust-example-${{ matrix.TARGET }}.tar.gz > snapcraft-rust-example-${{ matrix.TARGET }}.md5
 
       - name: Upload the artifact with the workflow run
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: snapcraft-rust-example-${{ matrix.TARGET }}-${{ github.event.inputs.example_version }}
           path: snapcraft-rust-example-${{ matrix.TARGET }}.*
